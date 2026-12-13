@@ -1,3 +1,12 @@
+## `1.71.0` - 2026-12-13
+- fixed performance of data exports from Admin page
+- fixed Velocity strict math deprecation warning
+- fixed permissions checks for operations (edit, close, merge, approve, restore, deprecate, delete) on questions an answers
+- fixed email sending batches broken when a single email gets rejected
+- fixed import endpoint lacking security checks and zip bomb mitigation
+- fixed voting does not check user's space membership status
+- removed Scoold traffic data from search index
+
 ## `1.70.5` - 2026-11-22
 - fixed security issue with admin recongition method matching lowercase admin identifiers
 
